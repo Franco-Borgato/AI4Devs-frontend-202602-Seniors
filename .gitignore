@@ -25,4 +25,7 @@ yarn-error.log*
 .idea
 .vscode
 
+# Local Settings
+.settings.local.json
+
 # .env
